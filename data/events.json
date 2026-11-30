@@ -2076,6 +2076,20 @@
       "status": "published",
       "checked_at": "2026-11-30",
       "editor_note": null
+    },
+    {
+      "id": "new-hanover-county-board-elections-2026-12-15",
+      "title": "New Hanover County Board of Elections Regular Meeting",
+      "category": "Public meeting",
+      "start": "2026-12-15T17:30:00-05:00",
+      "end": null,
+      "venue": "New Hanover County Board of Elections Office, 226 Government Center Drive, Wilmington, NC 28403",
+      "description": "Regular Board of Elections meeting; the 2026 schedule lists the meeting at 5:30 p.m. for the Board to conduct business as needed. Public notice will be issued if the Board adds or cancels meetings. Host: New Hanover County Board of Elections. End time not published.",
+      "source_url": "https://careers.nhcgov.com/DocumentCenter/View/12021/2026-BOE-Board-Meeting-Schedule?bidId=",
+      "source_name": "New Hanover County official 2026 Board of Elections meeting schedule",
+      "status": "published",
+      "checked_at": "2026-11-30",
+      "editor_note": "Beyond the 14-day review window; published schedule confirms date, time and location."
     }
   ]
 }
