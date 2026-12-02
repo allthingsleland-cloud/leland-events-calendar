@@ -2349,6 +2349,34 @@
       "status": "published",
       "checked_at": "2026-12-02",
       "editor_note": null
+    },
+    {
+      "id": "leland-live-at-lights-nbhs-choir-santa-2026-12-18",
+      "title": "Live at Leland in Lights — North Brunswick High School Choir & Santa",
+      "category": "Community event",
+      "start": "2026-12-18T17:30:00-05:00",
+      "end": "2026-12-18T20:30:00-05:00",
+      "venue": "Founders Park, 113 Town Hall Drive, Leland, NC 28451",
+      "description": "Free Leland in Lights evening with train rides and food trucks. The North Brunswick High School choir and Santa visits are scheduled from 6 to 8 p.m.; trains run 5:30 to 8:30 p.m. Host: Town of Leland. No registration required.",
+      "source_url": "https://nc-leland.civicplus.com/392/Leland-in-Lights",
+      "source_name": "Town of Leland official Leland in Lights schedule",
+      "status": "published",
+      "checked_at": "2026-12-02",
+      "editor_note": "Beyond the 14-day review window; the Town's official schedule confirms the date, program and hours."
+    },
+    {
+      "id": "leland-live-at-lights-dueling-pianos-2026-12-19",
+      "title": "Live at Leland in Lights — Dueling Pianos",
+      "category": "Community event",
+      "start": "2026-12-19T17:30:00-05:00",
+      "end": "2026-12-19T20:30:00-05:00",
+      "venue": "Founders Park, 113 Town Hall Drive, Leland, NC 28451",
+      "description": "Free Leland in Lights evening with train rides and food trucks. Dueling Pianos with Blazin' Keys Entertainment is scheduled from 6 to 8 p.m.; trains run 5:30 to 8:30 p.m. The beer garden is for patrons 21 and older; outside alcohol is prohibited. Host: Town of Leland.",
+      "source_url": "https://nc-leland.civicplus.com/392/Leland-in-Lights",
+      "source_name": "Town of Leland official Leland in Lights schedule",
+      "status": "published",
+      "checked_at": "2026-12-02",
+      "editor_note": "Beyond the 14-day review window; the Town's official schedule confirms the date, program and hours."
     }
   ]
 }
