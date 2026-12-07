@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_checked": "2026-12-06",
+  "last_checked": "2026-12-07",
   "events": [
     {
       "id": "leland-in-lights-nightly-display-2026",
@@ -1975,6 +1975,76 @@
       "source_name": "Latimer House Museum & Gardens official event calendar",
       "checked_at": "2026-12-05",
       "status": "published",
+      "editor_note": null
+    },
+    {
+      "id": "southport-harper-cape-fear-acappella-2026-12-15",
+      "title": "Cape Fear A Cappella",
+      "category": "Community event",
+      "start": "2026-12-15T13:00:00-05:00",
+      "end": null,
+      "venue": "Margaret and James Harper, Jr. Library, 109 West Moore Street, Southport, NC 28461",
+      "description": "Cape Fear A Cappella program at Harper Library. The December 2026 City of Southport newsletter lists the event at 1 p.m.; no end time or registration details are stated.",
+      "source_url": "https://www.cityofsouthport.gov/Documents/City%20Departments/Community%20Relations/Newsletters/2026/December%202026%2C%20Newsletter.pdf",
+      "source_name": "City of Southport December 2026 newsletter",
+      "status": "published",
+      "checked_at": "2026-12-07",
+      "editor_note": null
+    },
+    {
+      "id": "southport-harper-scribble-socie-tea-2026-12-16",
+      "title": "The Scribble Socie-Tea: Journaling",
+      "category": "Community event",
+      "start": "2026-12-16T15:30:00-05:00",
+      "end": null,
+      "venue": "Margaret and James Harper, Jr. Library, 109 West Moore Street, Southport, NC 28461",
+      "description": "The Scribble Socie-Tea: Journaling program at Harper Library. The December 2026 City of Southport newsletter lists the event at 3:30 p.m.; no end time or registration details are stated.",
+      "source_url": "https://www.cityofsouthport.gov/Documents/City%20Departments/Community%20Relations/Newsletters/2026/December%202026%2C%20Newsletter.pdf",
+      "source_name": "City of Southport December 2026 newsletter",
+      "status": "published",
+      "checked_at": "2026-12-07",
+      "editor_note": null
+    },
+    {
+      "id": "southport-harper-writers-group-2026-12-17",
+      "title": "Writers' Group",
+      "category": "Community event",
+      "start": "2026-12-17T13:00:00-05:00",
+      "end": null,
+      "venue": "Margaret and James Harper, Jr. Library, 109 West Moore Street, Southport, NC 28461",
+      "description": "Writers' Group gathering at Harper Library. The December 2026 City of Southport newsletter lists the event at 1 p.m.; no end time or registration details are stated.",
+      "source_url": "https://www.cityofsouthport.gov/Documents/City%20Departments/Community%20Relations/Newsletters/2026/December%202026%2C%20Newsletter.pdf",
+      "source_name": "City of Southport December 2026 newsletter",
+      "status": "published",
+      "checked_at": "2026-12-07",
+      "editor_note": null
+    },
+    {
+      "id": "southport-harper-holiday-music-bingo-2026-12-18",
+      "title": "Holiday Music Bingo",
+      "category": "Community event",
+      "start": "2026-12-18T14:00:00-05:00",
+      "end": null,
+      "venue": "Margaret and James Harper, Jr. Library, 109 West Moore Street, Southport, NC 28461",
+      "description": "Holiday Music Bingo at Harper Library. The December 2026 City of Southport newsletter lists the event at 2 p.m.; no end time or registration details are stated.",
+      "source_url": "https://www.cityofsouthport.gov/Documents/City%20Departments/Community%20Relations/Newsletters/2026/December%202026%2C%20Newsletter.pdf",
+      "source_name": "City of Southport December 2026 newsletter",
+      "status": "published",
+      "checked_at": "2026-12-07",
+      "editor_note": null
+    },
+    {
+      "id": "southport-harper-family-flix-2026-12-19",
+      "title": "Family Flix",
+      "category": "Community event",
+      "start": "2026-12-19T10:00:00-05:00",
+      "end": null,
+      "venue": "Margaret and James Harper, Jr. Library, 109 West Moore Street, Southport, NC 28461",
+      "description": "Family Flix screening at Harper Library. The December 2026 City of Southport newsletter lists the event at 10 a.m.; no end time or registration details are stated.",
+      "source_url": "https://www.cityofsouthport.gov/Documents/City%20Departments/Community%20Relations/Newsletters/2026/December%202026%2C%20Newsletter.pdf",
+      "source_name": "City of Southport December 2026 newsletter",
+      "status": "published",
+      "checked_at": "2026-12-07",
       "editor_note": null
     }
   ]
