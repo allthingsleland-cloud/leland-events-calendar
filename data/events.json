@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_checked": "2026-12-11",
+  "last_checked": "2026-12-12",
   "events": [
     {
       "id": "leland-in-lights-nightly-display-2026",
@@ -118,20 +118,6 @@
       "editor_note": null
     },
     {
-      "id": "southport-winter-craft-festival-2026-12-12",
-      "title": "Winter Craft Festival",
-      "category": "Community event",
-      "start": "2026-12-12T10:00:00-05:00",
-      "end": "2026-12-12T16:00:00-05:00",
-      "venue": "Bay Street, Downtown Southport, NC 28461",
-      "description": "Winter Craft Festival featuring handmade arts and crafts, winter vegetables, flowers, baked goods, honey, jellies and pickles. Organized by the City of Southport Community Relations Department. Public event; no registration requirement is listed.",
-      "source_url": "https://www.exploresouthportnc.gov/winterfest.php",
-      "source_name": "City of Southport official Winterfest schedule",
-      "checked_at": "2026-11-27",
-      "status": "published",
-      "editor_note": null
-    },
-    {
       "id": "wilmington-nature-linocut-stamps-2026-12-12",
       "title": "Nature Linocut Stamps",
       "category": "Community event",
@@ -146,18 +132,32 @@
       "editor_note": null
     },
     {
-      "id": "southport-winterfest-performing-arts-2026-12-12",
-      "title": "Winterfest Performing Arts",
+      "id": "southport-winter-craft-festival-2026-12-12",
+      "title": "Winter Craft Festival",
       "category": "Community event",
-      "start": "2026-12-12T11:00:00-05:00",
-      "end": "2026-12-12T15:00:00-05:00",
-      "venue": "Fort Johnston Lawn, 203 E Bay Street, Southport, NC 28461",
-      "description": "Winterfest Performing Arts program. The Dusty Quad with special guest David Condron performs 11 a.m.-1 p.m., followed by TrebleMakers. Sponsored by Up Your Arts as part of City of Southport Winterfest. No registration requirement is listed.",
+      "start": "2026-12-12T10:00:00-05:00",
+      "end": "2026-12-12T16:00:00-05:00",
+      "venue": "Bay Street, Downtown Southport, NC 28461",
+      "description": "Winter Craft Festival featuring handmade arts and crafts, winter vegetables, flowers, baked goods, honey, jellies and pickles. Organized by the City of Southport Community Relations Department. Public event; no registration requirement is listed.",
       "source_url": "https://www.exploresouthportnc.gov/winterfest.php",
       "source_name": "City of Southport official Winterfest schedule",
       "checked_at": "2026-11-27",
       "status": "published",
       "editor_note": null
+    },
+    {
+      "id": "library-bookmobile-town-creek-park-2026-12-12",
+      "title": "Brunswick County Library Bookmobile — Town Creek District Park Pop-up",
+      "category": "Community event",
+      "start": "2026-12-12T10:30:00-05:00",
+      "end": "2026-12-12T12:00:00-05:00",
+      "venue": "Town Creek Park, Winnabow, NC",
+      "description": "Public Bookmobile stop offering library cards, browsing and checkout, holds pickup, returns, programs, online-resource assistance and free Wi-Fi. The Bookmobile has an ADA-compatible wheelchair lift. Host: Brunswick County Public Library. Open to all ages; no registration requirement is listed.",
+      "source_url": "https://brunsco.libcal.com/event/18092613",
+      "source_name": "Brunswick County Public Library official LibCal event listing",
+      "status": "published",
+      "checked_at": "2026-12-12",
+      "editor_note": "Official listing does not publish a street address."
     },
     {
       "id": "wilmington-magic-on-market-2026-12-12",
@@ -172,6 +172,20 @@
       "status": "published",
       "checked_at": "2026-12-01",
       "editor_note": "Port City Daily published the 11 a.m.–3 p.m. hours and Dec. 5, 12 and 19 dates on Nov. 25, 2026: https://portcitydaily.com/community-and-events/2026/11/25/magic-on-market-holiday-event-to-take-place-in-december/"
+    },
+    {
+      "id": "southport-winterfest-performing-arts-2026-12-12",
+      "title": "Winterfest Performing Arts",
+      "category": "Community event",
+      "start": "2026-12-12T11:00:00-05:00",
+      "end": "2026-12-12T15:00:00-05:00",
+      "venue": "Fort Johnston Lawn, 203 E Bay Street, Southport, NC 28461",
+      "description": "Winterfest Performing Arts program. The Dusty Quad with special guest David Condron performs 11 a.m.-1 p.m., followed by TrebleMakers. Sponsored by Up Your Arts as part of City of Southport Winterfest. No registration requirement is listed.",
+      "source_url": "https://www.exploresouthportnc.gov/winterfest.php",
+      "source_name": "City of Southport official Winterfest schedule",
+      "checked_at": "2026-11-27",
+      "status": "published",
+      "editor_note": null
     },
     {
       "id": "leland-sensory-friendly-santa-2026-12-12",
@@ -202,6 +216,20 @@
       "editor_note": null
     },
     {
+      "id": "library-bookmobile-lockwood-folly-park-2026-12-12",
+      "title": "Brunswick County Library Bookmobile — Lockwood Folly District Park Pop-up",
+      "category": "Community event",
+      "start": "2026-12-12T12:30:00-05:00",
+      "end": "2026-12-12T14:00:00-05:00",
+      "venue": "Lockwood Folly Park, Supply, NC",
+      "description": "Public Bookmobile stop offering library cards, browsing and checkout, holds pickup, returns, programs, online-resource assistance and free Wi-Fi. The Bookmobile has an ADA-compatible wheelchair lift. Host: Brunswick County Public Library. Open to all ages; no registration requirement is listed.",
+      "source_url": "https://brunsco.libcal.com/event/18092659",
+      "source_name": "Brunswick County Public Library official LibCal event listing",
+      "status": "published",
+      "checked_at": "2026-12-12",
+      "editor_note": "Official listing does not publish a street address."
+    },
+    {
       "id": "southport-spark-the-season-winterfest-2026-12-12",
       "title": "Spark the Season at Winterfest",
       "category": "Community event",
@@ -214,6 +242,20 @@
       "checked_at": "2026-11-27",
       "status": "published",
       "editor_note": null
+    },
+    {
+      "id": "library-bookmobile-ocean-isle-beach-park-2026-12-12",
+      "title": "Brunswick County Library Bookmobile — Ocean Isle Beach Park Pop-up",
+      "category": "Community event",
+      "start": "2026-12-12T14:30:00-05:00",
+      "end": "2026-12-12T16:00:00-05:00",
+      "venue": "Ocean Isle Beach Park, Ocean Isle Beach, NC",
+      "description": "Public Bookmobile stop offering library cards, browsing and checkout, holds pickup, returns, programs, online-resource assistance and free Wi-Fi. The Bookmobile has an ADA-compatible wheelchair lift. Host: Brunswick County Public Library. Open to all ages; no registration requirement is listed.",
+      "source_url": "https://brunsco.libcal.com/event/18092666",
+      "source_name": "Brunswick County Public Library official LibCal event listing",
+      "status": "published",
+      "checked_at": "2026-12-12",
+      "editor_note": "Official listing does not publish a street address."
     },
     {
       "id": "holidays-on-water-drone-show-santa-2026-12-12",
@@ -454,6 +496,20 @@
       "editor_note": null
     },
     {
+      "id": "wilmington-buzzy-hands-kind-hearts-2026-12-16",
+      "title": "Buzzy Hands, Kind Hearts — Acts of Kindness",
+      "category": "Community event",
+      "start": "2026-12-16T10:00-05:00",
+      "end": "2026-12-16T12:00-05:00",
+      "venue": "Davis Center at Maides Park, 1101 Manly Avenue, Wilmington, NC",
+      "description": "Free community projects and activities focused on spreading kindness, such as making cards and assembling care packages. No registration required. Host: City of Wilmington.",
+      "source_url": "https://www.wilmingtonnc.gov/Events-directory/Buzzy-Hands-Kind-Hearts-Acts-of-Kindness",
+      "source_name": "City of Wilmington official event listing",
+      "status": "published",
+      "checked_at": "2026-12-02",
+      "editor_note": null
+    },
+    {
       "id": "library-lifelong-learners-human-journey-2026-12-16",
       "title": "LifeLong Learners: The Human Journey",
       "category": "Community event",
@@ -477,20 +533,6 @@
       "description": "Relaxed coloring and conversation for adults 18 and older; materials are provided or participants may bring their own. No registration required. Host: Brunswick County Public Library.",
       "source_url": "https://brunsco.libcal.com/event/15806676",
       "source_name": "Brunswick County Public Library official LibCal event listing",
-      "status": "published",
-      "checked_at": "2026-12-02",
-      "editor_note": null
-    },
-    {
-      "id": "wilmington-buzzy-hands-kind-hearts-2026-12-16",
-      "title": "Buzzy Hands, Kind Hearts — Acts of Kindness",
-      "category": "Community event",
-      "start": "2026-12-16T10:00-05:00",
-      "end": "2026-12-16T12:00-05:00",
-      "venue": "Davis Center at Maides Park, 1101 Manly Avenue, Wilmington, NC",
-      "description": "Free community projects and activities focused on spreading kindness, such as making cards and assembling care packages. No registration required. Host: City of Wilmington.",
-      "source_url": "https://www.wilmingtonnc.gov/Events-directory/Buzzy-Hands-Kind-Hearts-Acts-of-Kindness",
-      "source_name": "City of Wilmington official event listing",
       "status": "published",
       "checked_at": "2026-12-02",
       "editor_note": null
@@ -960,20 +1002,6 @@
       "editor_note": null
     },
     {
-      "id": "library-what-the-tech-swb-2026-12-23",
-      "title": "What the Tech?!",
-      "category": "Community event",
-      "start": "2026-12-23T15:00:00-05:00",
-      "end": "2026-12-23T17:00:00-05:00",
-      "venue": "Computer Lab, Southwest Brunswick Branch Library, 9400 Ocean Highway W, Carolina Shores, NC 28467",
-      "description": "Free one-on-one help with phones, tablets or computers. Appointments are required and last 30 minutes per person; bring a device and its power cords if requesting mobile-device help. Host: Brunswick County Public Library.",
-      "source_url": "https://brunsco.libcal.com/event/17439873",
-      "source_name": "Brunswick County Public Library official LibCal event listing",
-      "status": "published",
-      "checked_at": "2026-12-09",
-      "editor_note": null
-    },
-    {
       "id": "library-bookmobile-bridgeview-park-2026-12-23",
       "title": "Brunswick County Library Bookmobile — Bridgeview Park Stop",
       "category": "Community event",
@@ -986,6 +1014,20 @@
       "status": "published",
       "checked_at": "2026-12-09",
       "editor_note": "The official listing identifies Bridgeview Park but does not publish a street address."
+    },
+    {
+      "id": "library-what-the-tech-swb-2026-12-23",
+      "title": "What the Tech?!",
+      "category": "Community event",
+      "start": "2026-12-23T15:00:00-05:00",
+      "end": "2026-12-23T17:00:00-05:00",
+      "venue": "Computer Lab, Southwest Brunswick Branch Library, 9400 Ocean Highway W, Carolina Shores, NC 28467",
+      "description": "Free one-on-one help with phones, tablets or computers. Appointments are required and last 30 minutes per person; bring a device and its power cords if requesting mobile-device help. Host: Brunswick County Public Library.",
+      "source_url": "https://brunsco.libcal.com/event/17439873",
+      "source_name": "Brunswick County Public Library official LibCal event listing",
+      "status": "published",
+      "checked_at": "2026-12-09",
+      "editor_note": null
     },
     {
       "id": "library-dungeons-dragons-swb-2026-12-23",
@@ -1155,20 +1197,6 @@
       "editor_note": null
     },
     {
-      "id": "leland-planning-board-2026-12-15",
-      "title": "Leland Planning Board Meeting",
-      "category": "Public meeting",
-      "start": "2026-12-15T18:00:00-05:00",
-      "end": null,
-      "venue": "Leland Town Hall, 102 Town Hall Drive, Leland, NC 28451",
-      "description": "The Town's November 17 agenda identifies December 15 at 6 p.m. as the next regular Planning Board meeting. The Board reviews planning and land-use matters and makes recommendations to Town Council. Public meeting; agenda and end time are not yet published. Host: Town of Leland.",
-      "source_url": "https://townofleland.civicweb.net/document/250078/Planning%20Board%20-%2017%20Nov%202026.pdf?handle=C7DECC7A68CB49799E30F1A7FD5CA8AB",
-      "source_name": "Town of Leland official Planning Board agenda, November 17, 2026",
-      "checked_at": "2026-12-02",
-      "status": "published",
-      "editor_note": null
-    },
-    {
       "id": "northwest-city-hall-council-meeting-2026-12-15",
       "title": "City of Northwest City Hall Council Meeting",
       "category": "Public meeting",
@@ -1181,6 +1209,20 @@
       "status": "published",
       "checked_at": "2026-12-01",
       "editor_note": "Event title identifies City Hall; the official city site lists its address as 4889 Vernon Road."
+    },
+    {
+      "id": "leland-planning-board-2026-12-15",
+      "title": "Leland Planning Board Meeting",
+      "category": "Public meeting",
+      "start": "2026-12-15T18:00:00-05:00",
+      "end": null,
+      "venue": "Leland Town Hall, 102 Town Hall Drive, Leland, NC 28451",
+      "description": "The Town's November 17 agenda identifies December 15 at 6 p.m. as the next regular Planning Board meeting. The Board reviews planning and land-use matters and makes recommendations to Town Council. Public meeting; agenda and end time are not yet published. Host: Town of Leland.",
+      "source_url": "https://townofleland.civicweb.net/document/250078/Planning%20Board%20-%2017%20Nov%202026.pdf?handle=C7DECC7A68CB49799E30F1A7FD5CA8AB",
+      "source_name": "Town of Leland official Planning Board agenda, November 17, 2026",
+      "checked_at": "2026-12-02",
+      "status": "published",
+      "editor_note": null
     },
     {
       "id": "wilmington-design-adjustment-committee-2026-12-16",
