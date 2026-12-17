@@ -800,6 +800,76 @@
       "checked_at": "2026-11-21",
       "status": "published",
       "editor_note": null
+    },
+    {
+      "id": "library-socrates-cafe-barbee-2026-12-21",
+      "title": "Socrates Cafe Discussion Group",
+      "category": "Community event",
+      "start": "2026-12-21T09:30:00-05:00",
+      "end": "2026-12-21T11:00:00-05:00",
+      "venue": "Barbee Meeting Room, G.V. Barbee, Sr. Branch Library, Oak Island, NC",
+      "description": "In-person discussion group. The December 21 topic is “What should the US relationship be regarding Russia and China?” No registration required. Host: Brunswick County Public Library.",
+      "source_url": "https://brunsco.libcal.com/event/15778766",
+      "source_name": "Brunswick County Public Library official event listing",
+      "status": "published",
+      "checked_at": "2026-12-17",
+      "editor_note": null
+    },
+    {
+      "id": "library-murder-christmas-feast-harper-2026-12-31",
+      "title": "Murder at the Christmas Feast",
+      "category": "Community event",
+      "start": "2026-12-31T14:00:00-05:00",
+      "end": "2026-12-31T17:00:00-05:00",
+      "venue": "Harper Meeting Room, Margaret & James Harper, Jr. Library, 109 W. Moore Street, Southport, NC 28461",
+      "description": "Interactive murder-mystery program for adults; light bites provided. The library calendar showed a waitlist available when checked. Host: Brunswick County Public Library. Registration required; check the official calendar for current availability.",
+      "source_url": "https://brunsco.libcal.com/",
+      "source_name": "Brunswick County Public Library official events calendar; City of Southport December 2026 newsletter",
+      "status": "published",
+      "checked_at": "2026-12-17",
+      "editor_note": "Waitlist status can change; confirm current registration availability with the organizer."
+    },
+    {
+      "id": "library-tech-support-harper-2026-12-31",
+      "title": "One-on-One Tech Support",
+      "category": "Community event",
+      "start": "2026-12-31T13:00:00-05:00",
+      "end": "2026-12-31T15:00:00-05:00",
+      "venue": "Reference Room, Margaret & James Harper, Jr. Library, 109 W. Moore Street, Southport, NC 28461",
+      "description": "Thirty-minute one-on-one technology appointments for adults age 17 and older. Advance scheduling required; schedule through the library listing or call 910-253-1813. Host: Brunswick County Public Library.",
+      "source_url": "https://brunsco.libcal.com/event/18043304",
+      "source_name": "Brunswick County Public Library official event listing",
+      "status": "published",
+      "checked_at": "2026-12-17",
+      "editor_note": null
+    },
+    {
+      "id": "library-legomania-harper-2026-12-31",
+      "title": "LegoMania",
+      "category": "Community event",
+      "start": "2026-12-31T16:00:00-05:00",
+      "end": "2026-12-31T17:00:00-05:00",
+      "venue": "Kid Zone, Margaret & James Harper, Jr. Library, 109 W. Moore Street, Southport, NC 28461",
+      "description": "Lego building program; ages 3 and older welcome. No registration required. Host: Brunswick County Public Library.",
+      "source_url": "https://brunsco.libcal.com/event/17923667",
+      "source_name": "Brunswick County Public Library official event listing",
+      "status": "published",
+      "checked_at": "2026-12-17",
+      "editor_note": null
+    },
+    {
+      "id": "library-italian-learners-swb-2026-12-31",
+      "title": "Italian Language Learners Club",
+      "category": "Community event",
+      "start": "2026-12-31T17:00:00-05:00",
+      "end": "2026-12-31T18:30:00-05:00",
+      "venue": "SWB Meeting Room #127, Southwest Brunswick Branch Library, 9400 Ocean Highway W, Carolina Shores, NC 28467",
+      "description": "Conversation practice for Italian learners; this is not an instructional class. All learners ages 12 and older are welcome. Host: Brunswick County Public Library.",
+      "source_url": "https://brunsco.libcal.com/event/17057950",
+      "source_name": "Brunswick County Public Library official event listing",
+      "status": "published",
+      "checked_at": "2026-12-17",
+      "editor_note": null
     }
   ]
 }
