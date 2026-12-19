@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_checked": "2026-12-18",
+  "last_checked": "2026-12-19",
   "events": [
     {
       "id": "leland-in-lights-nightly-display-2026",
@@ -17,48 +17,6 @@
       "editor_note": null
     },
     {
-      "id": "library-read-therapy-dogs-swb-2026-12-18",
-      "title": "Read with Therapy Dogs",
-      "category": "Community event",
-      "start": "2026-12-18T11:00:00-05:00",
-      "end": "2026-12-18T12:00:00-05:00",
-      "venue": "Children's Library, Southwest Brunswick Branch Library, 9400 Ocean Highway W, Carolina Shores, NC 28467",
-      "description": "Children can read stories to therapy dogs. Open to all ages; no registration requirement is listed. Host: Brunswick County Public Library.",
-      "source_url": "https://brunsco.libcal.com/event/17493050",
-      "source_name": "Brunswick County Public Library official LibCal event listing",
-      "status": "published",
-      "checked_at": "2026-12-11",
-      "editor_note": null
-    },
-    {
-      "id": "southport-harper-holiday-music-bingo-2026-12-18",
-      "title": "Holiday Music Bingo",
-      "category": "Community event",
-      "start": "2026-12-18T14:00:00-05:00",
-      "end": null,
-      "venue": "Margaret and James Harper, Jr. Library, 109 West Moore Street, Southport, NC 28461",
-      "description": "Holiday Music Bingo at Harper Library. The December 2026 City of Southport newsletter lists the event at 2 p.m.; no end time or registration details are stated.",
-      "source_url": "https://www.cityofsouthport.gov/Documents/City%20Departments/Community%20Relations/Newsletters/2026/December%202026%2C%20Newsletter.pdf",
-      "source_name": "City of Southport December 2026 newsletter",
-      "status": "published",
-      "checked_at": "2026-12-07",
-      "editor_note": null
-    },
-    {
-      "id": "free-movie-fridays-thrillers-2026-12-18",
-      "title": "Free Movie Fridays: Thrillers in December",
-      "category": "Community event",
-      "start": "2026-12-18T15:30:00-05:00",
-      "end": "2026-12-18T17:30:00-05:00",
-      "venue": "Leland Branch Library, Leland, NC",
-      "description": "Free Friday movie screening in the library's December thriller series. Host: Brunswick County Library. No registration required.",
-      "source_url": "https://brunsco.libcal.com/event/18025478",
-      "source_name": "Brunswick County Library official event listing",
-      "checked_at": "2026-12-04",
-      "status": "published",
-      "editor_note": null
-    },
-    {
       "id": "poplar-grove-merry-bright-2026-12-18-22",
       "title": "Merry & Bright Festival — Final Weekend",
       "category": "Community event",
@@ -69,48 +27,6 @@
       "source_url": "https://poplargrove.org/festivals/all-is-bright/",
       "source_name": "Poplar Grove Historic House & Museum official event page",
       "checked_at": "2026-11-21",
-      "status": "published",
-      "editor_note": null
-    },
-    {
-      "id": "leland-live-at-lights-2026-12-18",
-      "title": "Live at Leland in Lights — North Brunswick High School Choir & Santa",
-      "category": "Community event",
-      "start": "2026-12-18T17:30:00-05:00",
-      "end": "2026-12-18T20:30:00-05:00",
-      "venue": "Founders Park, 113 Town Hall Drive, Leland, NC 28451",
-      "description": "Free evening at Leland in Lights. Leland Express train rides run 5:30-8:30 p.m.; food trucks are Seaview Crab Co. and The Green Bean. The North Brunswick High School choir and Santa visits are scheduled 6-8 p.m. Host: Town of Leland. No registration required.",
-      "source_url": "https://www.townofleland.com/392/Leland-in-Lights",
-      "source_name": "Town of Leland official Leland in Lights schedule",
-      "status": "published",
-      "checked_at": "2026-11-27",
-      "editor_note": null
-    },
-    {
-      "id": "wilmington-kids-night-out-halyburton-2026-12-18",
-      "title": "Kids Night Out",
-      "category": "Community event",
-      "start": "2026-12-18T17:30:00-05:00",
-      "end": "2026-12-18T20:00:00-05:00",
-      "venue": "Halyburton Park, 4099 S. 17th Street, Wilmington, NC 28405",
-      "description": "Evening program for children featuring nature activities, a themed walk through the park and pizza. Cost: $5. Registration required. Host: City of Wilmington Parks and Recreation.",
-      "source_url": "https://www.wilmingtonnc.gov/Events-directory/Kids-Night-Out",
-      "source_name": "City of Wilmington official event listing",
-      "status": "published",
-      "checked_at": "2026-12-16",
-      "editor_note": null
-    },
-    {
-      "id": "kure-beach-holiday-whoobie-whatty-2026-12-18",
-      "title": "Kure Beach Holiday Whoobie Whatty",
-      "category": "Community event",
-      "start": "2026-12-18T18:00:00-05:00",
-      "end": "2026-12-18T20:00:00-05:00",
-      "venue": "Ocean Front Park & Pavilion, 105 Atlantic Avenue, Kure Beach, NC 28449",
-      "description": "Free holiday event at Ocean Front Park & Pavilion. Donations will be collected for the Help Center of Federal Point. Host: Town of Kure Beach. No registration required.",
-      "source_url": "https://www.townofkurebeach.org/recreation/ocean-front-park-and-pavilion/activities-events",
-      "source_name": "Town of Kure Beach official events page",
-      "checked_at": "2026-12-04",
       "status": "published",
       "editor_note": null
     },
@@ -635,20 +551,6 @@
       "editor_note": null
     },
     {
-      "id": "wmpo-stip-mpo-amendment-26-8-comment-deadline-2026-12-18",
-      "title": "Deadline: Public Comment on WMPO STIP/MPO Amendment #26-8",
-      "category": "Public meeting",
-      "start": "2026-12-18T17:00:00-05:00",
-      "end": null,
-      "venue": "Submit by email to wmpo@wilmingtonnc.gov or by mail to Wilmington Urban Area MPO, P.O. Box 1810, Wilmington, NC 28402-1810",
-      "description": "Final deadline for public comments on WMPO Administrative Modification #26-8 to the 2026-2035 State/MPO Transportation Improvement Programs. The comment period opened Nov. 19 and closes Dec. 18 at 5 p.m. A printed copy is available at the WMPO office, 525 N. Fourth Street, Wilmington. Host: Wilmington Urban Area MPO. No registration required.",
-      "source_url": "https://www.wmpo.org/public-comment-opportunity-stip-mpo-amendment-26-8/",
-      "source_name": "Wilmington Urban Area MPO official announcement",
-      "checked_at": "2026-11-21",
-      "status": "published",
-      "editor_note": null
-    },
-    {
       "id": "library-socrates-cafe-barbee-2026-12-21",
       "title": "Socrates Cafe Discussion Group",
       "category": "Community event",
@@ -719,20 +621,6 @@
       "editor_note": null
     },
     {
-      "id": "bellamy-nights-of-lights-2026-12-18",
-      "title": "Nights of Lights",
-      "category": "Community event",
-      "start": "2026-12-18T17:00:00-05:00",
-      "end": "2026-12-18T20:00:00-05:00",
-      "venue": "Bellamy Mansion Museum, 503 Market Street, Wilmington, NC 28401",
-      "description": "Free holiday open house featuring decorated areas of the mansion and original slave quarters. Holiday treats and hot chocolate are available for purchase. No tickets or reservations required; donations are welcome. Host: Bellamy Mansion Museum.",
-      "source_url": "https://www.wilmingtonandbeaches.com/event/nights-of-lights/4654/",
-      "source_name": "Wilmington and Beaches official event listing; event presented by Bellamy Mansion Museum",
-      "status": "published",
-      "checked_at": "2026-12-18",
-      "editor_note": null
-    },
-    {
       "id": "bellamy-nights-of-lights-2026-12-19",
       "title": "Nights of Lights",
       "category": "Community event",
@@ -742,20 +630,6 @@
       "description": "Free holiday open house featuring decorated areas of the mansion and original slave quarters. Holiday treats and hot chocolate are available for purchase. No tickets or reservations required; donations are welcome. Host: Bellamy Mansion Museum.",
       "source_url": "https://www.wilmingtonandbeaches.com/event/nights-of-lights/4654/",
       "source_name": "Wilmington and Beaches official event listing; event presented by Bellamy Mansion Museum",
-      "status": "published",
-      "checked_at": "2026-12-18",
-      "editor_note": null
-    },
-    {
-      "id": "wilmington-voices-longest-night-2026-12-18",
-      "title": "The Longest Night Holiday Concert",
-      "category": "Community event",
-      "start": "2026-12-18T19:30:00-05:00",
-      "end": "2026-12-18T20:30:00-05:00",
-      "venue": "Grace United Methodist Church, 401 Grace Street, Wilmington, NC 28401",
-      "description": "Wilmington Voices winter concert celebrating hope, peace and renewal through sacred and secular choral music. Free and open to the public; non-ticketed. A suggested $15 donation is welcome. Host: Wilmington Voices.",
-      "source_url": "https://www.wilmingtonvoices.com/performances/the-longest-night",
-      "source_name": "Wilmington Voices official event page",
       "status": "published",
       "checked_at": "2026-12-18",
       "editor_note": null
