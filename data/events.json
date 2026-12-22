@@ -46,48 +46,6 @@
       "editor_note": null
     },
     {
-      "id": "library-chair-yoga-aarp-swb-2026-12-22",
-      "title": "Chair Yoga by AARP",
-      "category": "Community event",
-      "start": "2026-12-22T09:00:00-05:00",
-      "end": "2026-12-22T10:00:00-05:00",
-      "venue": "Online event; hosted through Southwest Brunswick Branch Library, Carolina Shores, NC. Access link is emailed after registration.",
-      "description": "Chair yoga session offered through AARP. Registration is required; the official listing currently indicates no seats are available and a waiting list is offered. Host: Brunswick County Public Library / AARP.",
-      "source_url": "https://brunsco.libcal.com/event/16269817",
-      "source_name": "Brunswick County Public Library official LibCal event listing",
-      "status": "published",
-      "checked_at": "2026-12-15",
-      "editor_note": null
-    },
-    {
-      "id": "library-genealogy-assistance-swb-2026-12-22",
-      "title": "Genealogy Assistance",
-      "category": "Community event",
-      "start": "2026-12-22T09:00:00-05:00",
-      "end": "2026-12-22T12:00:00-05:00",
-      "venue": "Computer Lab, Southwest Brunswick Branch Library, 9400 Ocean Highway W, Carolina Shores, NC 28467",
-      "description": "Free Ancestry assistance in the public computer lab. No registration required. Host: Brunswick County Public Library.",
-      "source_url": "https://brunsco.libcal.com/event/15623954",
-      "source_name": "Brunswick County Public Library official event listing",
-      "status": "published",
-      "checked_at": "2026-12-14",
-      "editor_note": null
-    },
-    {
-      "id": "harper-family-tree-help-shs-2026-12-22",
-      "title": "Family Tree Help with the Southport Historical Society",
-      "category": "Community event",
-      "start": "2026-12-22T10:00:00-05:00",
-      "end": "2026-12-22T12:00:00-05:00",
-      "venue": "Reference Room, Margaret & James Harper, Jr. Library, 109 West Moore Street, Southport, NC 28461",
-      "description": "Volunteer genealogists provide assistance with family research and guidance using library genealogy resources. First-come, first-served appointments are available, or reserve an appointment in advance. Host: Brunswick County Public Library and Southport Historical Society.",
-      "source_url": "https://brunsco.libcal.com/event/17988306",
-      "source_name": "Brunswick County Public Library official LibCal event listing",
-      "status": "published",
-      "checked_at": "2026-12-08",
-      "editor_note": null
-    },
-    {
       "id": "library-why-knot-stitch-swb-2026-12-22",
       "title": "Why Knot Stitch",
       "category": "Community event",
@@ -535,20 +493,6 @@
       "status": "published",
       "checked_at": "2026-12-21",
       "editor_note": "Calendar listing is the available direct source; no separate event detail page surfaced."
-    },
-    {
-      "id": "library-kids-holiday-movie-polar-express-barbee-2026-12-22",
-      "title": "Kids Holiday Movie — The Polar Express",
-      "category": "Community event",
-      "start": "2026-12-22T10:00:00-05:00",
-      "end": null,
-      "venue": "Barbee Meeting Room, G.V. Barbee, Sr. Branch Library, 8200 East Oak Island Drive, Oak Island, NC 28465",
-      "description": "Children's holiday movie program featuring The Polar Express. Host: Brunswick County Public Library. The official calendar lists the date, 10 a.m. start and venue; end time and registration requirements are not stated.",
-      "source_url": "https://brunsco.libcal.com/",
-      "source_name": "Brunswick County Public Library official events calendar",
-      "status": "published",
-      "checked_at": "2026-12-21",
-      "editor_note": "Calendar listing is the available direct source; end time and registration details are not published."
     },
     {
       "id": "library-move-it-monday-swb-2027-01-04",
