@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_checked": "2026-12-22",
+  "last_checked": "2026-12-23",
   "events": [
     {
       "id": "leland-in-lights-nightly-display-2026",
@@ -30,76 +30,6 @@
       "status": "published",
       "checked_at": "2026-12-18",
       "editor_note": "Opening hours follow regular Discovery Bay/Independence Mall hours."
-    },
-    {
-      "id": "poplar-grove-merry-bright-2026-12-18-22",
-      "title": "Merry & Bright Festival — Final Weekend",
-      "category": "Community event",
-      "start": "2026-12-18T17:00:00-05:00",
-      "end": "2026-12-22T21:00:00-05:00",
-      "venue": "Poplar Grove Historic House & Museum, 10200 US Highway 17, Wilmington, NC 28411",
-      "description": "Holiday light festival open 5-9 p.m. each evening Dec. 18-22. Includes illuminated grounds, Santa visits, decorated manor house, food trucks, concessions, a juried gift show, campfires and holiday activities. Tickets required: $10 all ages (children 2 and under free); family and season passes are also available. Host: Poplar Grove Foundation.",
-      "source_url": "https://poplargrove.org/festivals/all-is-bright/",
-      "source_name": "Poplar Grove Historic House & Museum official event page",
-      "checked_at": "2026-11-21",
-      "status": "published",
-      "editor_note": null
-    },
-    {
-      "id": "library-why-knot-stitch-swb-2026-12-22",
-      "title": "Why Knot Stitch",
-      "category": "Community event",
-      "start": "2026-12-22T11:00:00-05:00",
-      "end": "2026-12-22T15:00:00-05:00",
-      "venue": "SWB Meeting Room #124, Southwest Brunswick Branch Library, 9400 Ocean Highway W, Carolina Shores, NC 28467",
-      "description": "Informal adult stitching gathering; all skill levels are welcome. Host: Brunswick County Public Library. No registration requirement is stated on the listing.",
-      "source_url": "https://brunsco.libcal.com/event/15633508",
-      "source_name": "Brunswick County Public Library official event listing",
-      "status": "published",
-      "checked_at": "2026-12-14",
-      "editor_note": null
-    },
-    {
-      "id": "sandy-creek-town-hall-bookmobile-2026-12-22",
-      "title": "Sandy Creek Town Hall Bookmobile Stop",
-      "category": "Community event",
-      "start": "2026-12-22T14:30:00-05:00",
-      "end": "2026-12-22T16:30:00-05:00",
-      "venue": "Sandy Creek Town Hall, Brunswick County, NC",
-      "description": "Public Bookmobile stop. Visitors can get a library card, browse and check out materials, place and pick up holds, return materials, attend programs, get help with online resources and use free Wi-Fi. An ADA-compatible wheelchair lift is available. Host: Brunswick County Public Library. No registration requirement is listed.",
-      "source_url": "https://brunsco.libcal.com/event/16388380",
-      "source_name": "Brunswick County Public Library official event listing",
-      "status": "published",
-      "checked_at": "2026-12-14",
-      "editor_note": "The official listing identifies the venue as Sandy Creek Town Hall but does not provide a street address."
-    },
-    {
-      "id": "library-chess-club-swb-2026-12-22",
-      "title": "Chess Club",
-      "category": "Community event",
-      "start": "2026-12-22T15:00:00-05:00",
-      "end": "2026-12-22T16:00:00-05:00",
-      "venue": "SWB Meeting Room #125, Southwest Brunswick Branch Library, 9400 Ocean Highway W, Carolina Shores, NC 28467",
-      "description": "Chess club led by a former chess champion. New and experienced players are welcome; a limited number of boards are available to borrow. Host: Brunswick County Public Library. No registration requirement is stated on the listing.",
-      "source_url": "https://brunsco.libcal.com/event/15368424",
-      "source_name": "Brunswick County Public Library official event listing",
-      "status": "published",
-      "checked_at": "2026-12-14",
-      "editor_note": null
-    },
-    {
-      "id": "library-crafting-collective-rourk-2026-12-22",
-      "title": "The Crafting Collective",
-      "category": "Community event",
-      "start": "2026-12-22T15:30:00-05:00",
-      "end": "2026-12-22T17:00:00-05:00",
-      "venue": "Rourk Meeting Room (front half), Rourk Branch Library, 5068 Main Street, Shallotte, NC 28470",
-      "description": "Free adult craft gathering featuring hand embroidery, journaling, scrapbooking and other activities; materials are provided. Host: Brunswick County Public Library. No registration requirement is listed.",
-      "source_url": "https://brunsco.libcal.com/event/17606680",
-      "source_name": "Brunswick County Public Library official LibCal event listing",
-      "status": "published",
-      "checked_at": "2026-12-15",
-      "editor_note": null
     },
     {
       "id": "library-tops-swb-2026-12-23",
@@ -142,6 +72,20 @@
       "status": "published",
       "checked_at": "2026-12-20",
       "editor_note": null
+    },
+    {
+      "id": "library-outdoor-holiday-scavenger-hunt-bridgeview-2026-12-23",
+      "title": "Outdoor Holiday Scavenger Hunt",
+      "category": "Community event",
+      "start": "2026-12-23T14:00:00-05:00",
+      "end": "2026-12-23T16:30:00-05:00",
+      "venue": "Bridgeview Park, Holden Beach, NC",
+      "description": "Outdoor holiday scavenger hunt hosted with the Brunswick County Library Bookmobile. The official library calendar lists this event for all ages from 2–4:30 p.m. No registration requirement is stated. Host: Brunswick County Public Library.",
+      "source_url": "https://brunsco.libcal.com/calendar?cal%5B%5D=18533&cid=18533&ct%5B%5D=67148&d=0000-00-00&t=g",
+      "source_name": "Brunswick County Public Library official events calendar",
+      "status": "published",
+      "checked_at": "2026-12-22",
+      "editor_note": "Official calendar listing confirms date, time, venue and all-ages audience; no separate event detail page surfaced."
     },
     {
       "id": "library-bookmobile-bridgeview-park-2026-12-23",
@@ -453,48 +397,6 @@
       "editor_note": null
     },
     {
-      "id": "leland-citizens-academy-2027-01-06-2027-02-10",
-      "title": "Leland Citizens Academy — Six-Week Program",
-      "category": "Community event",
-      "start": "2027-01-06T15:00:00-05:00",
-      "end": "2027-02-10T17:00:00-05:00",
-      "venue": "Various Town of Leland facilities; individual session locations are not published",
-      "description": "Free six-week program introducing participants to Town government, budgeting, public safety, planning and development, public works, and parks and recreation. Sessions are held Wednesdays from 3–5 p.m., January 6 through February 10; this is a weekly program, not a continuous event. Open to people who live within Leland town limits or own a business within town limits. Application required by November 30, 2026; cohort limited to 20 participants. Selected applicants will be notified December 21. Host: Town of Leland.",
-      "source_url": "https://www.townofleland.com/leland-citizens-academy",
-      "source_name": "Town of Leland official Citizens Academy page",
-      "status": "published",
-      "checked_at": "2026-10-26",
-      "editor_note": "Schedule, eligibility, application deadline, and cohort limit confirmed by the Town. Individual session locations are not published."
-    },
-    {
-      "id": "leland-volunteer-mixer-2027-01-30",
-      "title": "Town of Leland Volunteer Mixer",
-      "category": "Community event",
-      "start": "2027-01-30T10:00:00-05:00",
-      "end": "2027-01-30T13:00:00-05:00",
-      "venue": "Leland Cultural Arts Center, 1212 Magnolia Village Way, Leland, NC 28451",
-      "description": "Community open house connecting residents with local nonprofits and volunteer opportunities. Open to all ages. Host: Town of Leland. Nonprofits wishing to host a booth must submit an interest form by December 7, 2026.",
-      "source_url": "https://www.townofleland.com/m/newsflash/Home/Detail/93",
-      "source_name": "Town of Leland official announcement",
-      "status": "published",
-      "checked_at": "2026-11-13",
-      "editor_note": null
-    },
-    {
-      "id": "library-holiday-wrap-stop-barbee-2026-12-22",
-      "title": "Holiday Wrap Stop",
-      "category": "Community event",
-      "start": "2026-12-22T16:00:00-05:00",
-      "end": "2026-12-22T18:00:00-05:00",
-      "venue": "Barbee Meeting Room, G.V. Barbee, Sr. Branch Library, 8200 East Oak Island Drive, Oak Island, NC 28465",
-      "description": "Drop-in gift-wrapping station; the library supplies wrapping paper, tape, ribbons, bows and tags. Bring gifts to wrap. Host: Brunswick County Public Library. The official calendar lists this as a drop-in program; no registration requirement is stated.",
-      "source_url": "https://brunsco.libcal.com/",
-      "source_name": "Brunswick County Public Library official events calendar",
-      "status": "published",
-      "checked_at": "2026-12-21",
-      "editor_note": "Calendar listing is the available direct source; no separate event detail page surfaced."
-    },
-    {
       "id": "library-move-it-monday-swb-2027-01-04",
       "title": "Move It Monday — Non-Impact Aerobics",
       "category": "Community event",
@@ -537,18 +439,144 @@
       "editor_note": "Calendar listing is the available direct source; no separate event detail page surfaced."
     },
     {
-      "id": "library-outdoor-holiday-scavenger-hunt-bridgeview-2026-12-23",
-      "title": "Outdoor Holiday Scavenger Hunt",
+      "id": "library-mahjong-beginners-harper-2027-01-05",
+      "title": "Mahjong Class for Beginners",
+      "start": "2027-01-05T13:00:00-05:00",
+      "end": "2027-01-05T15:00:00-05:00",
+      "venue": "Harper Meeting Room, Margaret & James Harper, Jr. Library, 109 W. Moore Street, Southport, NC 28461",
+      "description": "First session of a free four-session introductory course in American Mahjong, led by a volunteer instructor. Host: Brunswick County Public Library. The official calendar lists the event; registration details should be checked with the library.",
+      "source_url": "https://brunsco.libcal.com/calendar?cal%5B%5D=18533&cid=18533&t=g",
+      "source_name": "Brunswick County Public Library official events calendar"
+    },
+    {
+      "id": "library-paper-tales-rourk-2027-01-05",
+      "title": "Paper Tales: Japanese New Year Celebration",
+      "start": "2027-01-05T13:00:00-05:00",
+      "end": "2027-01-05T14:00:00-05:00",
+      "venue": "Rourk Meeting Room (rear half), Rourk Branch Library, 5068 Main Street, Shallotte, NC 28470",
+      "description": "Children's program introducing Oshogatsu, the Japanese New Year, through games and quizzes with UNCW Japan Outreach Initiative coordinator Kana Sahashi. Host: Brunswick County Public Library. The calendar showed 13 seats available when checked.",
+      "source_url": "https://brunsco.libcal.com/calendar?cal%5B%5D=18533&cid=18533&t=g",
+      "source_name": "Brunswick County Public Library official events calendar"
+    },
+    {
+      "id": "library-crafting-collective-rourk-2027-01-05",
+      "title": "The Crafting Collective",
+      "start": "2027-01-05T15:30:00-05:00",
+      "end": "2027-01-05T17:00:00-05:00",
+      "venue": "Rourk Meeting Room (front half), Rourk Branch Library, 5068 Main Street, Shallotte, NC 28470",
+      "description": "Free adult craft gathering featuring hand embroidery, journaling, scrapbooking and other activities; materials are provided. Host: Brunswick County Public Library. No registration requirement is listed.",
+      "source_url": "https://brunsco.libcal.com/calendar?cal%5B%5D=18533&cid=18533&t=g",
+      "source_name": "Brunswick County Public Library official events calendar"
+    },
+    {
+      "id": "wilmington-city-council-2027-01-05",
+      "title": "Wilmington City Council Meeting",
       "category": "Community event",
-      "start": "2026-12-23T14:00:00-05:00",
-      "end": "2026-12-23T16:30:00-05:00",
-      "venue": "Bridgeview Park, Holden Beach, NC",
-      "description": "Outdoor holiday scavenger hunt hosted with the Brunswick County Library Bookmobile. The official library calendar lists this event for all ages from 2–4:30 p.m. No registration requirement is stated. Host: Brunswick County Public Library.",
-      "source_url": "https://brunsco.libcal.com/calendar?cal%5B%5D=18533&cid=18533&ct%5B%5D=67148&d=0000-00-00&t=g",
+      "start": "2027-01-05T18:30:00-05:00",
+      "end": "2027-01-05T20:30:00-05:00",
+      "venue": "Council Chambers, City Hall at Skyline Center, 929 North Front Street, Wilmington, NC 28401",
+      "description": "Regular City Council meeting. The City provides remote viewing through GTV, its website, YouTube and the Cablecast app. Host: City of Wilmington. Public attendance is available; consult the agenda for public comment procedures.",
+      "source_url": "https://www.wilmingtonnc.gov/Events-directory/City-Council-Meeting",
+      "source_name": "City of Wilmington official meeting listing",
+      "status": "published",
+      "checked_at": "2026-12-23",
+      "editor_note": null
+    },
+    {
+      "id": "library-mindful-coloring-barbee-2027-01-06",
+      "title": "Mindful Coloring",
+      "start": "2027-01-06T10:00:00-05:00",
+      "end": "2027-01-06T11:00:00-05:00",
+      "venue": "Barbee Meeting Room, G.V. Barbee, Sr. Branch Library, 8200 East Oak Island Drive, Oak Island, NC 28465",
+      "description": "Adult coloring program. Registration is required; the official calendar showed 12 seats available when checked. Host: Brunswick County Public Library.",
+      "source_url": "https://brunsco.libcal.com/calendar?cal%5B%5D=18533&cid=18533&t=g",
+      "source_name": "Brunswick County Public Library official events calendar"
+    },
+    {
+      "id": "library-dementia-support-swb-2027-01-06",
+      "title": "Dementia Support Group",
+      "start": "2027-01-06T13:00:00-05:00",
+      "end": "2027-01-06T15:00:00-05:00",
+      "venue": "SWB Meeting Room #124, Southwest Brunswick Branch Library, 9400 Ocean Highway W, Carolina Shores, NC 28467",
+      "description": "Support group featuring education and guidance from dementia practitioner Holly Neddermann. Host: Brunswick County Public Library. The calendar does not state a registration requirement.",
+      "source_url": "https://brunsco.libcal.com/calendar?cal%5B%5D=18533&cid=18533&t=g",
+      "source_name": "Brunswick County Public Library official events calendar"
+    },
+    {
+      "id": "library-tech-support-barbee-2027-01-06",
+      "title": "One-on-One Tech Support",
+      "start": "2027-01-06T13:00:00-05:00",
+      "end": "2027-01-06T15:00:00-05:00",
+      "venue": "Barbee Meeting Room, G.V. Barbee, Sr. Branch Library, 8200 East Oak Island Drive, Oak Island, NC 28465",
+      "description": "Thirty-minute one-on-one appointments for help with computers, tablets or phones. Registration is required; call 910-253-1815 or visit the library to register. Host: Brunswick County Public Library.",
+      "source_url": "https://brunsco.libcal.com/calendar?cal%5B%5D=18533&cid=18533&t=g",
+      "source_name": "Brunswick County Public Library official events calendar"
+    },
+    {
+      "id": "friends-leland-library-meeting-2027-01-06",
+      "title": "Friends of the Leland Library Meeting",
+      "category": "Community meeting",
+      "start": "2027-01-06T13:30:00-05:00",
+      "end": "2027-01-06T15:00:00-05:00",
+      "venue": "Leland Meeting Room, Leland Branch Library, Leland, NC",
+      "description": "Public meeting of the Friends of the Leland Library. Host: Friends of the Leland Library. The official calendar does not list a registration requirement.",
+      "source_url": "https://brunsco.libcal.com/calendar?cal%5B%5D=18533&cid=18533&t=g",
       "source_name": "Brunswick County Public Library official events calendar",
       "status": "published",
-      "checked_at": "2026-12-22",
-      "editor_note": "Official calendar listing confirms date, time, venue and all-ages audience; no separate event detail page surfaced."
+      "checked_at": "2026-12-23",
+      "editor_note": "Street address not displayed in the calendar result; venue identified as Leland Branch Library."
+    },
+    {
+      "id": "library-as-page-turns-swb-2027-01-06",
+      "title": "As the Page Turns Book Club",
+      "start": "2027-01-06T15:00:00-05:00",
+      "end": "2027-01-06T17:00:00-05:00",
+      "venue": "SWB Meeting Room #127, Southwest Brunswick Branch Library, 9400 Ocean Highway W, Carolina Shores, NC 28467",
+      "description": "Adult book club meeting to discuss a selected book; the library describes the group as reading a variety of books and encouraging discussion. Host: Brunswick County Public Library.",
+      "source_url": "https://brunsco.libcal.com/calendar?cal%5B%5D=18533&cid=18533&t=g",
+      "source_name": "Brunswick County Public Library official events calendar"
+    },
+    {
+      "id": "leland-citizens-academy-2027-01-06-2027-02-10",
+      "title": "Leland Citizens Academy — Six-Week Program",
+      "category": "Community event",
+      "start": "2027-01-06T15:00:00-05:00",
+      "end": "2027-02-10T17:00:00-05:00",
+      "venue": "Various Town of Leland facilities; individual session locations are not published",
+      "description": "Free six-week program introducing participants to Town government, budgeting, public safety, planning and development, public works, and parks and recreation. Sessions are held Wednesdays from 3–5 p.m., January 6 through February 10; this is a weekly program, not a continuous event. Open to people who live within Leland town limits or own a business within town limits. Application required by November 30, 2026; cohort limited to 20 participants. Selected applicants will be notified December 21. Host: Town of Leland.",
+      "source_url": "https://www.townofleland.com/leland-citizens-academy",
+      "source_name": "Town of Leland official Citizens Academy page",
+      "status": "published",
+      "checked_at": "2026-10-26",
+      "editor_note": "Schedule, eligibility, application deadline, and cohort limit confirmed by the Town. Individual session locations are not published."
+    },
+    {
+      "id": "wilmington-planning-commission-2027-01-06",
+      "title": "Wilmington Planning Commission Meeting",
+      "category": "Community event",
+      "start": "2027-01-06T18:00:00-05:00",
+      "end": "2027-01-06T22:00:00-05:00",
+      "venue": "Council Chambers, City Hall at Skyline Center, 929 North Front Street, Wilmington, NC 28401",
+      "description": "Regular Planning Commission meeting. Remote viewing is available through the City's GTV service, website, YouTube and Cablecast app. Host: City of Wilmington. Consult the agenda for matters scheduled and public participation procedures.",
+      "source_url": "https://www.wilmingtonnc.gov/Events-directory/Planning-Commission",
+      "source_name": "City of Wilmington official Planning Commission listing",
+      "status": "published",
+      "checked_at": "2026-12-23",
+      "editor_note": null
+    },
+    {
+      "id": "leland-volunteer-mixer-2027-01-30",
+      "title": "Town of Leland Volunteer Mixer",
+      "category": "Community event",
+      "start": "2027-01-30T10:00:00-05:00",
+      "end": "2027-01-30T13:00:00-05:00",
+      "venue": "Leland Cultural Arts Center, 1212 Magnolia Village Way, Leland, NC 28451",
+      "description": "Community open house connecting residents with local nonprofits and volunteer opportunities. Open to all ages. Host: Town of Leland. Nonprofits wishing to host a booth must submit an interest form by December 7, 2026.",
+      "source_url": "https://www.townofleland.com/m/newsflash/Home/Detail/93",
+      "source_name": "Town of Leland official announcement",
+      "status": "published",
+      "checked_at": "2026-11-13",
+      "editor_note": null
     }
   ]
 }
