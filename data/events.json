@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_checked": "2026-12-24",
+  "last_checked": "2026-12-25",
   "events": [
     {
       "id": "leland-in-lights-nightly-display-2026",
@@ -568,6 +568,45 @@
       "source_name": "Brunswick County Public Library official event listing",
       "status": "published",
       "checked_at": "2026-12-24"
+    },
+    {
+      "id": "library-lifelong-learners-human-journey-harper-2027-01-06",
+      "title": "LifeLong Learners: The Human Journey",
+      "category": "Community event",
+      "start": "2027-01-06T10:00:00-05:00",
+      "end": "2027-01-06T11:30:00-05:00",
+      "venue": "Harper Meeting Room, Margaret & James Harper, Jr. Library, 109 W. Moore Street, Southport, NC 28461",
+      "description": "Free lecture series exploring human migration since the Stone Age through anthropology, genetics, trade, culture and climate change, followed by discussion. All are welcome; no registration required. Host: Brunswick County Public Library.",
+      "source_url": "https://brunsco.libcal.com/event/17084680",
+      "source_name": "Brunswick County Public Library official event listing",
+      "status": "published",
+      "checked_at": "2026-12-25"
+    },
+    {
+      "id": "library-what-the-tech-swb-2027-01-06",
+      "title": "What the Tech?!",
+      "category": "Community event",
+      "start": "2027-01-06T15:00:00-05:00",
+      "end": "2027-01-06T17:00:00-05:00",
+      "venue": "Computer Lab, Southwest Brunswick Branch Library, 9400 Ocean Highway W, Carolina Shores, NC 28467",
+      "description": "Free one-on-one help with phones, tablets and computers. Appointments are required and last 30 minutes; bring the device and power cords for mobile-device assistance. Host: Brunswick County Public Library.",
+      "source_url": "https://brunsco.libcal.com/event/17439875",
+      "source_name": "Brunswick County Public Library official event listing",
+      "status": "published",
+      "checked_at": "2026-12-25"
+    },
+    {
+      "id": "library-friday-fiction-book-club-barbee-2027-01-08",
+      "title": "Friday Fiction Book Club",
+      "category": "Community event",
+      "start": "2027-01-08T10:00:00-05:00",
+      "end": "2027-01-08T11:00:00-05:00",
+      "venue": "Barbee Meeting Room, G.V. Barbee, Sr. Branch Library, 8200 East Oak Island Drive, Oak Island, NC 28465",
+      "description": "Adult fiction book club discussion. A limited quantity of books is available for checkout from the library in advance; the official calendar showed four registration places remaining when checked. Host: Brunswick County Public Library.",
+      "source_url": "https://brunsco.libcal.com/calendar?cal%5B%5D=18533&cid=18533&ct%5B%5D=65528&d=0000-00-00&t=d",
+      "source_name": "Brunswick County Public Library official events calendar",
+      "status": "published",
+      "checked_at": "2026-12-25"
     }
   ]
 }
