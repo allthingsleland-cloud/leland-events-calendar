@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_checked": "2026-12-26",
+  "last_checked": "2026-12-28",
   "events": [
     {
       "id": "leland-in-lights-nightly-display-2026",
@@ -702,6 +702,48 @@
       "source_name": "Brunswick County Public Library official events calendar",
       "status": "published",
       "checked_at": "2026-12-26"
+    },
+    {
+      "id": "wilmington-crochet-community-creations-2027-01-07",
+      "title": "Crochet & Community Creations",
+      "category": "Community event",
+      "start": "2027-01-07T10:00:00-05:00",
+      "end": "2027-01-07T12:00:00-05:00",
+      "venue": "MLK Community Center, 401 S. 8th Street, Wilmington, NC 28401",
+      "description": "Free hands-on crochet program teaching basic stitches and techniques while participants work on individual projects and community-service projects. Bring yarn and a crochet hook. No registration required. Host: City of Wilmington Parks and Recreation.",
+      "source_url": "https://www.wilmingtonnc.gov/Connect-With-Us/Department-Directory/Parks-Recreation/Facilities/Community-Centers/MLK-Community-Center",
+      "source_name": "City of Wilmington official MLK Community Center program listing",
+      "status": "published",
+      "checked_at": "2026-12-28",
+      "editor_note": null
+    },
+    {
+      "id": "wilmington-teen-movie-night-2027-01-07",
+      "title": "Teen Movie Night",
+      "category": "Community event",
+      "start": "2027-01-07T16:00:00-05:00",
+      "end": "2027-01-07T18:00:00-05:00",
+      "venue": "MLK Community Center, 401 S. 8th Street, Wilmington, NC 28401",
+      "description": "Free movie program for teens with refreshments and social time. No registration required. Host: City of Wilmington Parks and Recreation.",
+      "source_url": "https://www.wilmingtonnc.gov/Connect-With-Us/Department-Directory/Parks-Recreation/Facilities/Community-Centers/MLK-Community-Center",
+      "source_name": "City of Wilmington official MLK Community Center program listing",
+      "status": "published",
+      "checked_at": "2026-12-28",
+      "editor_note": null
+    },
+    {
+      "id": "wilmington-youth-movie-night-2027-01-08",
+      "title": "Youth Movie Night",
+      "category": "Community event",
+      "start": "2027-01-08T17:30:00-05:00",
+      "end": "2027-01-08T19:00:00-05:00",
+      "venue": "MLK Community Center, 401 S. 8th Street, Wilmington, NC 28401",
+      "description": "Free monthly family movie night hosted by Wilmington Parks and Recreation. Registration is required; register online or in person at MLK Community Center. Contact Mary Jones at mary.jones@wilmingtonnc.gov for details about the movie.",
+      "source_url": "https://www.wilmingtonnc.gov/Events-directory/Youth-Movie-Night",
+      "source_name": "City of Wilmington official Youth Movie Night event listing",
+      "status": "published",
+      "checked_at": "2026-12-28",
+      "editor_note": null
     }
   ]
 }
