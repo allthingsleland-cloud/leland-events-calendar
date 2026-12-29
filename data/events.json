@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_checked": "2026-12-28",
+  "last_checked": "2026-12-29",
   "events": [
     {
       "id": "leland-in-lights-nightly-display-2026",
@@ -380,6 +380,19 @@
       "editor_note": null
     },
     {
+      "id": "library-lifelong-learners-human-journey-harper-2027-01-06",
+      "title": "LifeLong Learners: The Human Journey",
+      "category": "Community event",
+      "start": "2027-01-06T10:00:00-05:00",
+      "end": "2027-01-06T11:30:00-05:00",
+      "venue": "Harper Meeting Room, Margaret & James Harper, Jr. Library, 109 W. Moore Street, Southport, NC 28461",
+      "description": "Free lecture series exploring human migration since the Stone Age through anthropology, genetics, trade, culture and climate change, followed by discussion. All are welcome; no registration required. Host: Brunswick County Public Library.",
+      "source_url": "https://brunsco.libcal.com/event/17084680",
+      "source_name": "Brunswick County Public Library official event listing",
+      "status": "published",
+      "checked_at": "2026-12-25"
+    },
+    {
       "id": "library-mindful-coloring-barbee-2027-01-06",
       "title": "Mindful Coloring",
       "start": "2027-01-06T10:00:00-05:00",
@@ -419,20 +432,6 @@
       "checked_at": "2026-12-23"
     },
     {
-      "id": "friends-leland-library-meeting-2027-01-06",
-      "title": "Friends of the Leland Library Meeting",
-      "category": "Community meeting",
-      "start": "2027-01-06T13:30:00-05:00",
-      "end": "2027-01-06T15:00:00-05:00",
-      "venue": "Leland Meeting Room, Leland Branch Library, Leland, NC",
-      "description": "Public meeting of the Friends of the Leland Library. Host: Friends of the Leland Library. The official calendar does not list a registration requirement.",
-      "source_url": "https://brunsco.libcal.com/calendar?cal%5B%5D=18533&cid=18533&t=g",
-      "source_name": "Brunswick County Public Library official events calendar",
-      "status": "published",
-      "checked_at": "2026-12-23",
-      "editor_note": "Street address not displayed in the calendar result; venue identified as Leland Branch Library."
-    },
-    {
       "id": "library-as-page-turns-swb-2027-01-06",
       "title": "As the Page Turns Book Club",
       "start": "2027-01-06T15:00:00-05:00",
@@ -460,6 +459,19 @@
       "editor_note": "Schedule, eligibility, application deadline, and cohort limit confirmed by the Town. Individual session locations are not published."
     },
     {
+      "id": "library-what-the-tech-swb-2027-01-06",
+      "title": "What the Tech?!",
+      "category": "Community event",
+      "start": "2027-01-06T15:00:00-05:00",
+      "end": "2027-01-06T17:00:00-05:00",
+      "venue": "Computer Lab, Southwest Brunswick Branch Library, 9400 Ocean Highway W, Carolina Shores, NC 28467",
+      "description": "Free one-on-one help with phones, tablets and computers. Appointments are required and last 30 minutes; bring the device and power cords for mobile-device assistance. Host: Brunswick County Public Library.",
+      "source_url": "https://brunsco.libcal.com/event/17439875",
+      "source_name": "Brunswick County Public Library official event listing",
+      "status": "published",
+      "checked_at": "2026-12-25"
+    },
+    {
       "id": "wilmington-planning-commission-2027-01-06",
       "title": "Wilmington Planning Commission Meeting",
       "category": "Community event",
@@ -474,17 +486,17 @@
       "editor_note": null
     },
     {
-      "id": "leland-volunteer-mixer-2027-01-30",
-      "title": "Town of Leland Volunteer Mixer",
+      "id": "wilmington-crochet-community-creations-2027-01-07",
+      "title": "Crochet & Community Creations",
       "category": "Community event",
-      "start": "2027-01-30T10:00:00-05:00",
-      "end": "2027-01-30T13:00:00-05:00",
-      "venue": "Leland Cultural Arts Center, 1212 Magnolia Village Way, Leland, NC 28451",
-      "description": "Community open house connecting residents with local nonprofits and volunteer opportunities. Open to all ages. Host: Town of Leland. Nonprofits wishing to host a booth must submit an interest form by December 7, 2026.",
-      "source_url": "https://www.townofleland.com/m/newsflash/Home/Detail/93",
-      "source_name": "Town of Leland official announcement",
+      "start": "2027-01-07T10:00:00-05:00",
+      "end": "2027-01-07T12:00:00-05:00",
+      "venue": "MLK Community Center, 401 S. 8th Street, Wilmington, NC 28401",
+      "description": "Free hands-on crochet program teaching basic stitches and techniques while participants work on individual projects and community-service projects. Bring yarn and a crochet hook. No registration required. Host: City of Wilmington Parks and Recreation.",
+      "source_url": "https://www.wilmingtonnc.gov/Connect-With-Us/Department-Directory/Parks-Recreation/Facilities/Community-Centers/MLK-Community-Center",
+      "source_name": "City of Wilmington official MLK Community Center program listing",
       "status": "published",
-      "checked_at": "2026-11-13",
+      "checked_at": "2026-12-28",
       "editor_note": null
     },
     {
@@ -516,19 +528,6 @@
       "editor_note": "Official listing reports registrations fully booked."
     },
     {
-      "id": "library-legomania-harper-2027-01-07",
-      "title": "LegoMania",
-      "category": "Community event",
-      "start": "2027-01-07T16:00:00-05:00",
-      "end": "2027-01-07T17:00:00-05:00",
-      "venue": "Kid Zone, Margaret & James Harper, Jr. Library, 109 W. Moore Street, Southport, NC 28461",
-      "description": "Lego-building program; ages 3 and older are welcome. No registration required. Host: Brunswick County Public Library.",
-      "source_url": "https://brunsco.libcal.com/event/17923667",
-      "source_name": "Brunswick County Public Library official event listing",
-      "status": "published",
-      "checked_at": "2026-12-24"
-    },
-    {
       "id": "library-dungeons-dragons-harper-2027-01-07",
       "title": "Dungeons & Dragons (Ages 12+)",
       "category": "Community event",
@@ -557,6 +556,33 @@
       "editor_note": "Official calendar search listing confirms the Jan. 7 date and 4–6 p.m. hours."
     },
     {
+      "id": "library-legomania-harper-2027-01-07",
+      "title": "LegoMania",
+      "category": "Community event",
+      "start": "2027-01-07T16:00:00-05:00",
+      "end": "2027-01-07T17:00:00-05:00",
+      "venue": "Kid Zone, Margaret & James Harper, Jr. Library, 109 W. Moore Street, Southport, NC 28461",
+      "description": "Lego-building program; ages 3 and older are welcome. No registration required. Host: Brunswick County Public Library.",
+      "source_url": "https://brunsco.libcal.com/event/17923667",
+      "source_name": "Brunswick County Public Library official event listing",
+      "status": "published",
+      "checked_at": "2026-12-24"
+    },
+    {
+      "id": "wilmington-teen-movie-night-2027-01-07",
+      "title": "Teen Movie Night",
+      "category": "Community event",
+      "start": "2027-01-07T16:00:00-05:00",
+      "end": "2027-01-07T18:00:00-05:00",
+      "venue": "MLK Community Center, 401 S. 8th Street, Wilmington, NC 28401",
+      "description": "Free movie program for teens with refreshments and social time. No registration required. Host: City of Wilmington Parks and Recreation.",
+      "source_url": "https://www.wilmingtonnc.gov/Connect-With-Us/Department-Directory/Parks-Recreation/Facilities/Community-Centers/MLK-Community-Center",
+      "source_name": "City of Wilmington official MLK Community Center program listing",
+      "status": "published",
+      "checked_at": "2026-12-28",
+      "editor_note": null
+    },
+    {
       "id": "library-italian-language-learners-swb-2027-01-07",
       "title": "Italian Language Learners Club",
       "category": "Community event",
@@ -568,32 +594,6 @@
       "source_name": "Brunswick County Public Library official event listing",
       "status": "published",
       "checked_at": "2026-12-24"
-    },
-    {
-      "id": "library-lifelong-learners-human-journey-harper-2027-01-06",
-      "title": "LifeLong Learners: The Human Journey",
-      "category": "Community event",
-      "start": "2027-01-06T10:00:00-05:00",
-      "end": "2027-01-06T11:30:00-05:00",
-      "venue": "Harper Meeting Room, Margaret & James Harper, Jr. Library, 109 W. Moore Street, Southport, NC 28461",
-      "description": "Free lecture series exploring human migration since the Stone Age through anthropology, genetics, trade, culture and climate change, followed by discussion. All are welcome; no registration required. Host: Brunswick County Public Library.",
-      "source_url": "https://brunsco.libcal.com/event/17084680",
-      "source_name": "Brunswick County Public Library official event listing",
-      "status": "published",
-      "checked_at": "2026-12-25"
-    },
-    {
-      "id": "library-what-the-tech-swb-2027-01-06",
-      "title": "What the Tech?!",
-      "category": "Community event",
-      "start": "2027-01-06T15:00:00-05:00",
-      "end": "2027-01-06T17:00:00-05:00",
-      "venue": "Computer Lab, Southwest Brunswick Branch Library, 9400 Ocean Highway W, Carolina Shores, NC 28467",
-      "description": "Free one-on-one help with phones, tablets and computers. Appointments are required and last 30 minutes; bring the device and power cords for mobile-device assistance. Host: Brunswick County Public Library.",
-      "source_url": "https://brunsco.libcal.com/event/17439875",
-      "source_name": "Brunswick County Public Library official event listing",
-      "status": "published",
-      "checked_at": "2026-12-25"
     },
     {
       "id": "library-friday-fiction-book-club-barbee-2027-01-08",
@@ -622,20 +622,6 @@
       "checked_at": "2026-12-26"
     },
     {
-      "id": "library-classic-sci-fi-movie-fridays-leland-2027-01-08",
-      "title": "Classic Sci-Fi Movie Fridays",
-      "category": "Community event",
-      "start": "2027-01-08T15:30:00-05:00",
-      "end": "2027-01-08T18:00:00-05:00",
-      "venue": "Leland Meeting Room, Leland Branch Library, Leland, NC",
-      "description": "Friday movie showing featuring classic science-fiction films. Host: Brunswick County Public Library. The official calendar listing does not specify a registration requirement.",
-      "source_url": "https://brunsco.libcal.com/calendar?cal%5B%5D=18533&cid=18533&t=g",
-      "source_name": "Brunswick County Public Library official events calendar",
-      "status": "published",
-      "checked_at": "2026-12-26",
-      "editor_note": "The calendar listing confirms the date, time and Leland Branch location; film title not stated in the search listing."
-    },
-    {
       "id": "library-bookmobile-ocean-isle-beach-park-2027-01-08",
       "title": "Brunswick County Library Bookmobile — Ocean Isle Beach Park Stop",
       "category": "Community event",
@@ -650,18 +636,32 @@
       "editor_note": "The official schedule identifies the park but does not publish a street address."
     },
     {
-      "id": "library-lego-play-swb-2027-01-09",
-      "title": "Lego & Play — Free Play",
+      "id": "library-classic-sci-fi-movie-fridays-leland-2027-01-08",
+      "title": "Classic Sci-Fi Movie Fridays",
       "category": "Community event",
-      "start": "2027-01-09T00:00:00-05:00",
-      "end": "2027-01-09T23:59:00-05:00",
-      "all_day": true,
-      "venue": "Center Pit, Southwest Brunswick Branch Library, 9400 Ocean Highway W, Carolina Shores, NC 28467",
-      "description": "Drop-in Lego play; children ages 6–11 can create with Legos provided in the library's center pit. Host: Brunswick County Public Library. No registration required.",
-      "source_url": "https://brunsco.libcal.com/event/17479826",
+      "start": "2027-01-08T15:30:00-05:00",
+      "end": "2027-01-08T18:00:00-05:00",
+      "venue": "Leland Meeting Room, Leland Branch Library, Leland, NC",
+      "description": "Friday movie showing featuring classic science-fiction films. Host: Brunswick County Public Library. The official calendar listing does not specify a registration requirement.",
+      "source_url": "https://brunsco.libcal.com/calendar?cal%5B%5D=18533&cid=18533&t=g",
       "source_name": "Brunswick County Public Library official events calendar",
       "status": "published",
-      "checked_at": "2026-12-26"
+      "checked_at": "2026-12-26",
+      "editor_note": "The calendar listing confirms the date, time and Leland Branch location; film title not stated in the search listing."
+    },
+    {
+      "id": "wilmington-youth-movie-night-2027-01-08",
+      "title": "Youth Movie Night",
+      "category": "Community event",
+      "start": "2027-01-08T17:30:00-05:00",
+      "end": "2027-01-08T19:00:00-05:00",
+      "venue": "MLK Community Center, 401 S. 8th Street, Wilmington, NC 28401",
+      "description": "Free monthly family movie night hosted by Wilmington Parks and Recreation. Registration is required; register online or in person at MLK Community Center. Contact Mary Jones at mary.jones@wilmingtonnc.gov for details about the movie.",
+      "source_url": "https://www.wilmingtonnc.gov/Events-directory/Youth-Movie-Night",
+      "source_name": "City of Wilmington official Youth Movie Night event listing",
+      "status": "published",
+      "checked_at": "2026-12-28",
+      "editor_note": null
     },
     {
       "id": "library-jr-art-cart-swb-2027-01-09",
@@ -673,6 +673,20 @@
       "venue": "Center Pit, Southwest Brunswick Branch Library, 9400 Ocean Highway W, Carolina Shores, NC 28467",
       "description": "Drop-in art activities for children; the library hosts its art cart in the center pit all day Saturday. Host: Brunswick County Public Library. No registration requirement is listed.",
       "source_url": "https://brunsco.libcal.com/calendar?cal%5B%5D=18533&cid=18533&t=g",
+      "source_name": "Brunswick County Public Library official events calendar",
+      "status": "published",
+      "checked_at": "2026-12-26"
+    },
+    {
+      "id": "library-lego-play-swb-2027-01-09",
+      "title": "Lego & Play — Free Play",
+      "category": "Community event",
+      "start": "2027-01-09T00:00:00-05:00",
+      "end": "2027-01-09T23:59:00-05:00",
+      "all_day": true,
+      "venue": "Center Pit, Southwest Brunswick Branch Library, 9400 Ocean Highway W, Carolina Shores, NC 28467",
+      "description": "Drop-in Lego play; children ages 6–11 can create with Legos provided in the library's center pit. Host: Brunswick County Public Library. No registration required.",
+      "source_url": "https://brunsco.libcal.com/event/17479826",
       "source_name": "Brunswick County Public Library official events calendar",
       "status": "published",
       "checked_at": "2026-12-26"
@@ -704,46 +718,74 @@
       "checked_at": "2026-12-26"
     },
     {
-      "id": "wilmington-crochet-community-creations-2027-01-07",
-      "title": "Crochet & Community Creations",
+      "id": "library-move-it-monday-kickboxing-swb-2027-01-11",
+      "title": "Move It Monday — Kickboxing",
       "category": "Community event",
-      "start": "2027-01-07T10:00:00-05:00",
-      "end": "2027-01-07T12:00:00-05:00",
-      "venue": "MLK Community Center, 401 S. 8th Street, Wilmington, NC 28401",
-      "description": "Free hands-on crochet program teaching basic stitches and techniques while participants work on individual projects and community-service projects. Bring yarn and a crochet hook. No registration required. Host: City of Wilmington Parks and Recreation.",
-      "source_url": "https://www.wilmingtonnc.gov/Connect-With-Us/Department-Directory/Parks-Recreation/Facilities/Community-Centers/MLK-Community-Center",
-      "source_name": "City of Wilmington official MLK Community Center program listing",
+      "start": "2027-01-11T09:00:00-05:00",
+      "end": "2027-01-11T10:00:00-05:00",
+      "venue": "SWB Meeting Room #127, Southwest Brunswick Branch Library, 9400 Ocean Highway W, Carolina Shores, NC 28467",
+      "description": "Free group fitness class; the second Monday session is kickboxing. Participants must sign a waiver and are encouraged to bring a workout mat. Host: Brunswick County Public Library in partnership with AARP Virtual Community. No advance registration is listed.",
+      "source_url": "https://brunsco.libcal.com/event/17306285",
+      "source_name": "Brunswick County Public Library official event listing",
       "status": "published",
-      "checked_at": "2026-12-28",
+      "checked_at": "2026-12-29",
       "editor_note": null
     },
     {
-      "id": "wilmington-teen-movie-night-2027-01-07",
-      "title": "Teen Movie Night",
+      "id": "library-rourk-branch-book-club-2027-01-11",
+      "title": "Rourk Branch Book Club",
       "category": "Community event",
-      "start": "2027-01-07T16:00:00-05:00",
-      "end": "2027-01-07T18:00:00-05:00",
-      "venue": "MLK Community Center, 401 S. 8th Street, Wilmington, NC 28401",
-      "description": "Free movie program for teens with refreshments and social time. No registration required. Host: City of Wilmington Parks and Recreation.",
-      "source_url": "https://www.wilmingtonnc.gov/Connect-With-Us/Department-Directory/Parks-Recreation/Facilities/Community-Centers/MLK-Community-Center",
-      "source_name": "City of Wilmington official MLK Community Center program listing",
+      "start": "2027-01-11T13:00:00-05:00",
+      "end": "2027-01-11T14:00:00-05:00",
+      "venue": "Rourk Meeting Room (rear half), Rourk Branch Library, 5068 Main Street, Shallotte, NC 28470",
+      "description": "Monthly book-club discussion at Rourk Branch Library. No registration required; call the library at 910-253-2665 for book information. Host: Brunswick County Public Library.",
+      "source_url": "https://brunsco.libcal.com/calendar?cal%5B%5D=18533&cid=18533&ct%5B%5D=65528&d=0000-00-00&t=d",
+      "source_name": "Brunswick County Public Library official events calendar",
       "status": "published",
-      "checked_at": "2026-12-28",
+      "checked_at": "2026-12-29",
       "editor_note": null
     },
     {
-      "id": "wilmington-youth-movie-night-2027-01-08",
-      "title": "Youth Movie Night",
+      "id": "library-romance-book-club-rourk-2027-01-12",
+      "title": "Romance Book Club",
       "category": "Community event",
-      "start": "2027-01-08T17:30:00-05:00",
-      "end": "2027-01-08T19:00:00-05:00",
-      "venue": "MLK Community Center, 401 S. 8th Street, Wilmington, NC 28401",
-      "description": "Free monthly family movie night hosted by Wilmington Parks and Recreation. Registration is required; register online or in person at MLK Community Center. Contact Mary Jones at mary.jones@wilmingtonnc.gov for details about the movie.",
-      "source_url": "https://www.wilmingtonnc.gov/Events-directory/Youth-Movie-Night",
-      "source_name": "City of Wilmington official Youth Movie Night event listing",
+      "start": "2027-01-12T17:30:00-05:00",
+      "end": "2027-01-12T18:30:00-05:00",
+      "venue": "Rourk Meeting Room (rear half), Rourk Branch Library, 5068 Main Street, Shallotte, NC 28470",
+      "description": "Monthly discussion of romance fiction. Host: Brunswick County Public Library. Registration is required; the official calendar showed 20 seats available when checked.",
+      "source_url": "https://brunsco.libcal.com/calendar?cal%5B%5D=18533&cid=18533&ct%5B%5D=65528&d=0000-00-00&t=d",
+      "source_name": "Brunswick County Public Library official events calendar",
       "status": "published",
-      "checked_at": "2026-12-28",
+      "checked_at": "2026-12-29",
       "editor_note": null
+    },
+    {
+      "id": "leland-volunteer-mixer-2027-01-30",
+      "title": "Town of Leland Volunteer Mixer",
+      "category": "Community event",
+      "start": "2027-01-30T10:00:00-05:00",
+      "end": "2027-01-30T13:00:00-05:00",
+      "venue": "Leland Cultural Arts Center, 1212 Magnolia Village Way, Leland, NC 28451",
+      "description": "Community open house connecting residents with local nonprofits and volunteer opportunities. Open to all ages. Host: Town of Leland. Nonprofits wishing to host a booth must submit an interest form by December 7, 2026.",
+      "source_url": "https://www.townofleland.com/m/newsflash/Home/Detail/93",
+      "source_name": "Town of Leland official announcement",
+      "status": "published",
+      "checked_at": "2026-11-13",
+      "editor_note": null
+    },
+    {
+      "id": "friends-leland-library-meeting-2027-01-06",
+      "title": "Friends of the Leland Library Meeting",
+      "category": "Community meeting",
+      "start": "2027-01-06T13:30:00-05:00",
+      "end": "2027-01-06T15:00:00-05:00",
+      "venue": "Leland Meeting Room, Leland Branch Library, Leland, NC",
+      "description": "Public meeting of the Friends of the Leland Library. Host: Friends of the Leland Library. The official calendar does not list a registration requirement.",
+      "source_url": "https://brunsco.libcal.com/calendar?cal%5B%5D=18533&cid=18533&t=g",
+      "source_name": "Brunswick County Public Library official events calendar",
+      "status": "published",
+      "checked_at": "2026-12-23",
+      "editor_note": "Street address not displayed in the calendar result; venue identified as Leland Branch Library."
     }
   ]
 }
